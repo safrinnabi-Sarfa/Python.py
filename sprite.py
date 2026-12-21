@@ -77,4 +77,4 @@ def main():
  
 if __name__ == "__main__":
     main()
-#i added comments to the code to explain what each section does... and i figured out how to use it because i'm pretty sure we haven't done this in class yet. i also somehow figured out how to make the sprite change color when it touches the edges of the screen.
+#i added comments to the code to explain what each section does...
